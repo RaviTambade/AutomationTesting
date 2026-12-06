@@ -4,6 +4,9 @@
 // state, behaviour, identity
 
 class Developer{
+    firstname:string = "";
+    lastname:string = "";
+    projectworkingon:string = "";
 
     constructor(){
 
@@ -14,6 +17,10 @@ class Developer{
     }
 
     code(){
+
+    }
+
+    Reviewcode(){
 
     }
 }
