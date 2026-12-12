@@ -1,0 +1,90 @@
+
+@model List<PortalApp.Models.Product>
+
+@{
+    ViewData["Title"] = "Products";
+}
+
+<h1>Products available for Sale</h1>
+<hr />
+
+<div class="mb-3">
+    <a asp-controller="ShoppingCart" asp-action="Index" class="btn btn-outline-primary">View Cart</a>
+    <a asp-controller="OrderProcessing" asp-action="Index" class="btn btn-outline-secondary">My Orders</a>
+</div>
+
+<!-- Product Search -->
+<form asp-controller="Products" asp-action="Index" method="get" class="mb-4">
+    <div class="input-group">
+        <input
+            type="text"
+            name="search"
+            value="@ViewBag.Search"
+            class="form-control"
+            placeholder="Search products"
+        />
+
+        <button type="submit" class="btn btn-primary">
+            Search
+        </button>
+
+        <a asp-controller="Products" asp-action="Index" class="btn btn-secondary">
+            Clear
+        </a>
+    </div>
+</form>
+
+<!-- Product List -->
+@if (Model.Count == 0)
+{
+    <p class="alert alert-warning">No products found.</p>
+}
+else
+{
+    <div class="row g-4">
+        @foreach (var product in Model)
+        {
+            <div class="col-md-6">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">@product.Title</h5>
+
+                        <p class="card-text">@product.Description</p>
+
+                        <p class="mb-1">
+                            <strong>Price:</strong>
+                            @product.UnitPrice.ToString("C")
+                        </p>
+
+                        <p>
+                            <strong>In stock:</strong>
+                            @product.Stock
+                        </p>
+
+                        <div class="d-flex gap-2">
+                            <a asp-action="Details"
+                               asp-route-id="@product.Id"
+                               class="btn btn-outline-primary">
+                                Details
+                            </a>
+
+                            <form asp-controller="ShoppingCart"
+                                  asp-action="AddToCart"
+                                  method="post">
+
+                                <input type="hidden" name="id" value="@product.Id" />
+                                <input type="hidden" name="quantity" value="1" />
+
+                                <button type="submit"
+                                        class="btn btn-success"
+                                        @(product.Stock < 1 ? "disabled" : null)>
+                                    Add to Cart
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}

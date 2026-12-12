@@ -1,0 +1,69 @@
+
+@model PortalApp.Models.Product
+
+@{
+    ViewData["Title"] = Model.Title;
+}
+
+<div class="container mt-4">
+
+    <h1>Product Details</h1>
+    <hr />
+
+    <div class="card shadow-sm">
+        <div class="card-header bg-primary text-white">
+            <h4 class="mb-0">@Model.Title</h4>
+        </div>
+
+        <div class="card-body">
+
+            <dl class="row">
+
+                <dt class="col-sm-3">Product ID</dt>
+                <dd class="col-sm-9">@Model.Id</dd>
+
+                <dt class="col-sm-3">Product Name</dt>
+                <dd class="col-sm-9">@Model.Title</dd>
+
+                <dt class="col-sm-3">Description</dt>
+                <dd class="col-sm-9">@Model.Description</dd>
+
+                <dt class="col-sm-3">Price</dt>
+                <dd class="col-sm-9">@Model.UnitPrice.ToString("C")</dd>
+
+                <dt class="col-sm-3">Stock</dt>
+                <dd class="col-sm-9">@Model.Stock</dd>
+
+            </dl>
+
+            <hr />
+
+            <div class="d-flex gap-2">
+
+                <form asp-controller="ShoppingCart"
+                      asp-action="AddToCart"
+                      method="post">
+
+                    <input type="hidden" name="id" value="@Model.Id" />
+                    <input type="hidden" name="quantity" value="1" />
+
+                    <button type="submit"
+                            class="btn btn-success"
+                            disabled="@(Model.Stock < 1)">
+                        Add to Cart
+                    </button>
+
+                </form>
+
+                <a asp-controller="Products"
+                   asp-action="Index"
+                   class="btn btn-secondary">
+                    Back to Products
+                </a>
+
+            </div>
+
+        </div>
+    </div>
+
+</div>

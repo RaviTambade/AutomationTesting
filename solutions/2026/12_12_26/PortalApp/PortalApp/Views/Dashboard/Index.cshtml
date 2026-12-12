@@ -1,0 +1,93 @@
+@{
+    ViewData["Title"] = "Customers Dashboard";
+}
+
+<div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+    <div>
+        <h1 class="mb-1">Customers Dashboard</h1>
+        <p class="text-muted mb-0">A snapshot of customer relationships and follow-ups.</p>
+    </div>
+    <a asp-controller="Customers" asp-action="Index" class="btn btn-primary">View customers</a>
+</div>
+
+<div class="row g-3 mb-4">
+    <div class="col-sm-6 col-xl-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h2 class="h6 text-muted">Total customers</h2>
+                <p class="display-6 fw-semibold mb-1">248</p>
+                <p class="small text-muted mb-0">Customer records in CRM</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-sm-6 col-xl-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h2 class="h6 text-muted">Active customers</h2>
+                <p class="display-6 fw-semibold mb-1">184</p>
+                <p class="small text-muted mb-0">Currently engaged customers</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-sm-6 col-xl-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h2 class="h6 text-muted">Open leads</h2>
+                <p class="display-6 fw-semibold mb-1">32</p>
+                <p class="small text-muted mb-0">Prospects to follow up with</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-sm-6 col-xl-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h2 class="h6 text-muted">Follow-ups due</h2>
+                <p class="display-6 fw-semibold mb-1">7</p>
+                <p class="small text-muted mb-0">Scheduled for this week</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<section class="card">
+    <div class="card-header bg-white d-flex flex-wrap justify-content-between align-items-center gap-2">
+        <h2 class="h5 mb-0">Recent customer activity</h2>
+        <a asp-controller="Customers" asp-action="Index" class="btn btn-sm btn-outline-primary">Open CRM</a>
+    </div>
+    <div class="table-responsive">
+        <table class="table table-hover align-middle mb-0">
+            <thead>
+                <tr>
+                    <th scope="col">Customer</th>
+                    <th scope="col">Company</th>
+                    <th scope="col">Activity</th>
+                    <th scope="col">Status</th>
+                    <th scope="col">Last contact</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Anish Adak</td>
+                    <td>Northwind Traders</td>
+                    <td>Discussed the spring product range</td>
+                    <td><span class="badge text-bg-success">Active</span></td>
+                    <td>Today</td>
+                </tr>
+                <tr>
+                    <td>Pranav Waghmode</td>
+                    <td>Contoso Ltd.</td>
+                    <td>Initial product inquiry</td>
+                    <td><span class="badge text-bg-primary">Lead</span></td>
+                    <td>Yesterday</td>
+                </tr>
+                <tr>
+                    <td>Maya Patel</td>
+                    <td>Fabrikam Inc.</td>
+                    <td>Requested a follow-up meeting</td>
+                    <td><span class="badge text-bg-warning">Follow-up</span></td>
+                    <td>Monday</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>

@@ -1,0 +1,3465 @@
+[
+  {
+    "Id": 1,
+    "CustomerName": "Guest",
+    "PlacedAt": "2026-12-02T16:59:53.2441644Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 4,
+        "Total": 16,
+        "IsCancelled": false,
+        "CancellationReason": null
+      },
+      {
+        "ProductId": 13,
+        "Title": "Rose",
+        "UnitPrice": 5,
+        "Quantity": 1,
+        "Total": 5,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 21,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 2,
+    "CustomerName": "ravi",
+    "PlacedAt": "2026-12-03T11:45:14.6598525Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 8,
+        "Total": 32,
+        "IsCancelled": false,
+        "CancellationReason": null
+      },
+      {
+        "ProductId": 14,
+        "Title": "Jasmine",
+        "UnitPrice": 1,
+        "Quantity": 3,
+        "Total": 3,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 35,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 3,
+    "CustomerName": "Guest",
+    "PlacedAt": "2026-12-05T02:00:04.4566196Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 5,
+        "Total": 20,
+        "IsCancelled": false,
+        "CancellationReason": null
+      },
+      {
+        "ProductId": 15,
+        "Title": "Lily",
+        "UnitPrice": 5,
+        "Quantity": 100,
+        "Total": 500,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 520,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 4,
+    "CustomerName": "Guest",
+    "PlacedAt": "2026-12-05T09:29:36.630516Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 15,
+        "Title": "Lily",
+        "UnitPrice": 5,
+        "Quantity": 3,
+        "Total": 15,
+        "IsCancelled": false,
+        "CancellationReason": null
+      },
+      {
+        "ProductId": 13,
+        "Title": "Rose",
+        "UnitPrice": 5,
+        "Quantity": 1,
+        "Total": 5,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 20,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 5,
+    "CustomerName": "ravi",
+    "PlacedAt": "2026-12-05T10:14:46.0792102Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 14,
+        "Title": "Jasmine",
+        "UnitPrice": 1,
+        "Quantity": 5,
+        "Total": 5,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 5,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 6,
+    "CustomerName": "Guest",
+    "PlacedAt": "2026-12-08T07:03:47.19098Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 7,
+    "CustomerName": "Guest",
+    "PlacedAt": "2026-12-08T07:04:50.5667708Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 8,
+    "CustomerName": "Guest",
+    "PlacedAt": "2026-12-08T07:11:16.3942235Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 9,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T07:50:57.1248256Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 2,
+        "Total": 8,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 8,
+    "CancellationReason": "dont awant",
+    "CancelledAt": "2026-12-11T16:18:23.3742455Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 10,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T07:53:32.4981523Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 2,
+        "Total": 8,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 8,
+    "CancellationReason": "don\u0027t  want",
+    "CancelledAt": "2026-12-11T16:17:29.5466764Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 11,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T07:54:32.0377029Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 2,
+        "Total": 8,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 8,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 12,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T08:48:54.3821341Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 2,
+        "Total": 8,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 8,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 13,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T08:58:39.2753332Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 14,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T08:58:50.0183514Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 15,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T08:59:01.9562594Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 16,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T08:59:12.7049063Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 17,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T08:59:24.8418025Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 18,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T08:59:46.2177731Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 19,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T08:59:56.9382538Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 20,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:00:07.5978911Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 21,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:00:20.4378799Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 22,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:00:00Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 2,
+        "Total": 8,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 8,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "Online",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 23,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:15:02.0676946Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Changed my mind",
+    "CancelledAt": "2026-12-08T09:15:05.2158857Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 24,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:15:14.975789Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Changed my mind",
+    "CancelledAt": "2026-12-08T09:15:19.1642605Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 25,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:15:28.851792Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Changed my mind",
+    "CancelledAt": "2026-12-08T09:15:31.9894242Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 26,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:15:47.0646646Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Changed my mind",
+    "CancelledAt": "2026-12-08T09:15:50.1839287Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 27,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:15:59.8707446Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Changed my mind",
+    "CancelledAt": "2026-12-08T09:16:03.010115Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 28,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:16:14.0648902Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Changed my mind",
+    "CancelledAt": "2026-12-08T09:16:17.1688432Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 29,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:16:37.0719592Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 30,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:16:47.7636001Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 31,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:16:58.4512Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Changed my mind",
+    "CancelledAt": "2026-12-08T09:17:01.5772572Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 32,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:17:13.2632403Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Changed my mind",
+    "CancelledAt": "2026-12-08T09:17:16.3889271Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 33,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:17:26.0546907Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 34,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:17:36.7139139Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 35,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:23:38.5558596Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Changed my mind",
+    "CancelledAt": "2026-12-08T09:23:41.6962216Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 36,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:23:51.3536809Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Changed my mind",
+    "CancelledAt": "2026-12-08T09:23:55.5484222Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 37,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:24:05.2011035Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Changed my mind",
+    "CancelledAt": "2026-12-08T09:24:08.3185446Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 38,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:24:23.0109154Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Changed my mind",
+    "CancelledAt": "2026-12-08T09:24:26.1315908Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 39,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:24:35.754363Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Changed my mind",
+    "CancelledAt": "2026-12-08T09:24:38.8733616Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 40,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:24:49.8861892Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Changed my mind",
+    "CancelledAt": "2026-12-08T09:24:53.0189521Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 41,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:25:12.8428568Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 42,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:25:23.5234815Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 43,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:25:34.2676515Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Changed my mind",
+    "CancelledAt": "2026-12-08T09:25:37.3922725Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 44,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:25:49.1770315Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Changed my mind",
+    "CancelledAt": "2026-12-08T09:25:52.3023699Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 45,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:26:01.9613041Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 46,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:26:12.63456Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 47,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:26:24.3489483Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T09:26:27.4747933Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 48,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:50:18.3875554Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 49,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:51:02.7321612Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Changed my mind",
+    "CancelledAt": "2026-12-08T09:51:05.8724788Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 50,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:55:42.5433408Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Changed my mind",
+    "CancelledAt": "2026-12-08T09:55:45.6747079Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 51,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T09:58:55.640602Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 2,
+        "Total": 8,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 8,
+    "CancellationReason": "Cancel before shipment",
+    "CancelledAt": "2026-12-08T09:58:58.7801608Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 52,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:00:09.5259867Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T10:00:12.6665066Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 53,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:01:42.4406831Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T10:01:45.5730772Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 54,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:02:45.9028618Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T10:02:49.0350244Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 55,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:04:51.9186727Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T10:04:55.0307608Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 56,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:05:52.1698382Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T10:05:55.3069333Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 57,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:08:34.558115Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Testing cancelled status",
+    "CancelledAt": "2026-12-08T10:08:37.6833688Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 58,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:12:16.3632128Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Testing cancelled status",
+    "CancelledAt": "2026-12-08T10:12:19.4948425Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 59,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:15:06.9669897Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 60,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:15:43.9369669Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 61,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:16:53.1436876Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 62,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:19:36.1443968Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 63,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:19:53.5747869Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 64,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:20:48.6425309Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T10:20:51.7499342Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 65,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:22:42.5485713Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T10:22:45.6731323Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 66,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:23:06.429055Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T10:23:09.5622259Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 67,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:24:13.1342429Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T10:24:16.2468043Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 68,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:25:24.8612201Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T10:25:27.9870544Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 69,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:29:50.3873599Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 70,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:31:42.8275298Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 71,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:32:28.0619212Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 72,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:33:11.7131979Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 73,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:33:59.1488583Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 74,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:34:47.7249816Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 75,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:44:31.5786142Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 2,
+        "Total": 8,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 8,
+    "CancellationReason": "Cancel before shipment",
+    "CancelledAt": "2026-12-08T10:44:34.7045529Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 76,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:44:44.3476664Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T10:44:47.4672892Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 77,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:44:57.1333572Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Testing cancellation confirmation",
+    "CancelledAt": "2026-12-08T10:45:00.280312Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 78,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:53:01.0042316Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 2,
+        "Total": 8,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 8,
+    "CancellationReason": "Cancel before shipment",
+    "CancelledAt": "2026-12-08T10:53:04.1295288Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 79,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:53:13.802562Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T10:53:16.9208348Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 80,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:53:26.6013692Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Testing cancellation confirmation",
+    "CancelledAt": "2026-12-08T10:53:29.7265982Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 81,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:53:39.392348Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T10:53:42.5178643Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 82,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:53:52.1753869Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T10:53:55.281007Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 83,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:54:04.9053021Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T10:54:08.023758Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 84,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:54:17.7302056Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T10:54:20.8356409Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 85,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:54:42.7153215Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 86,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:54:54.7710573Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 87,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T10:55:04.4167242Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 88,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T11:06:51.821684Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 4,
+        "Total": 16,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 16,
+    "CancellationReason": "Cancel before shipment",
+    "CancelledAt": "2026-12-08T11:06:54.9478674Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 89,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T11:07:04.6414784Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T11:07:07.7811065Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 90,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T11:07:17.4317125Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Testing cancellation confirmation",
+    "CancelledAt": "2026-12-08T11:07:20.5725972Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 91,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T11:07:30.2103558Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T11:07:33.3218878Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 92,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T11:07:42.9585563Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T11:07:46.0710501Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 93,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T11:07:55.7305296Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T11:07:58.8275025Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 94,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T11:08:08.4861828Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T11:08:11.5848865Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 95,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T11:08:33.4360411Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 96,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T11:08:45.4371295Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 97,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T11:08:55.0677318Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 98,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:01:17.8377888Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 4,
+        "Total": 16,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 16,
+    "CancellationReason": "Cancel before shipment",
+    "CancelledAt": "2026-12-08T12:01:20.9945377Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 99,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:01:30.6714269Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T12:01:33.8120438Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 100,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:02:00.4824021Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 2,
+        "Total": 8,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 8,
+    "CancellationReason": "Cancel before shipment",
+    "CancelledAt": "2026-12-08T12:02:02.1096897Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 101,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:02:07.2567758Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T12:02:08.886362Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 102,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:02:14.0378865Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Testing cancellation confirmation",
+    "CancelledAt": "2026-12-08T12:02:15.6568531Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 103,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:02:20.8006382Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T12:02:22.4348634Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 104,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:02:27.5669912Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T12:02:29.1768673Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 105,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:02:34.3281025Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T12:02:35.9349491Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 106,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:02:41.1198771Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T12:02:42.73918Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 107,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:03:04.3986382Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 2,
+        "Total": 8,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 8,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 108,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:03:18.9452565Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 109,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:03:24.0774039Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 110,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:19:49.1148714Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 3,
+        "Total": 12,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 12,
+    "CancellationReason": "Cancel before shipment",
+    "CancelledAt": "2026-12-08T12:19:50.9149596Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 111,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:19:56.8574454Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T12:19:58.6268236Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 112,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:20:04.5814323Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Testing cancellation confirmation",
+    "CancelledAt": "2026-12-08T12:20:06.3025545Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 113,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:20:12.2077397Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T12:20:13.9814076Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 114,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:20:19.877152Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T12:20:21.6473207Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 115,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:20:27.6077666Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T12:20:29.3971998Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 116,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:20:35.4765362Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T12:20:37.2057905Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 117,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:21:02.3108122Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 2,
+        "Total": 8,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 8,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 118,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:21:16.455891Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 119,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:21:22.3881685Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 120,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:24:43.0019377Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 4,
+        "Total": 16,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 16,
+    "CancellationReason": "Cancel before shipment",
+    "CancelledAt": "2026-12-08T12:24:44.7921647Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 121,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:24:50.794668Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T12:24:52.5719168Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 122,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:24:58.4414074Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Testing cancellation confirmation",
+    "CancelledAt": "2026-12-08T12:25:00.1878645Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 123,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:25:06.0503857Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T12:25:07.7944218Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 124,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:25:13.7151986Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T12:25:15.4901549Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 125,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:25:21.4576342Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T12:25:23.2280749Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 126,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:25:29.0994043Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T12:25:30.8630942Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 127,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:25:56.0930328Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 2,
+        "Total": 8,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 8,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 128,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:26:10.3062247Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 129,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:26:16.3179324Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 130,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:41:57.5897246Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 131,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:42:06.9113963Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 132,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:42:17.5915307Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 133,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:42:24.5732997Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T12:42:26.2931811Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 134,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:42:32.2609426Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T12:42:34.0268832Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 135,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:42:39.9754587Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Testing cancellation confirmation",
+    "CancelledAt": "2026-12-08T12:42:41.7129206Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 136,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:42:47.5701146Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T12:42:49.3037339Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 137,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:42:55.2470817Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T12:42:56.9777764Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 138,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:43:02.9765845Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Cancel before shipment",
+    "CancelledAt": "2026-12-08T12:43:04.7340612Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 139,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-08T12:43:10.7616538Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-08T12:43:12.5257324Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 140,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-09T04:13:24.0110526Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 2,
+        "Total": 8,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 8,
+    "CancellationReason": "Cancel before shipment",
+    "CancelledAt": "2026-12-09T04:13:27.1774804Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 141,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-09T04:13:36.9380375Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-09T04:13:40.1115305Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 142,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-09T04:13:49.9552809Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Testing cancellation confirmation",
+    "CancelledAt": "2026-12-09T04:13:53.1301857Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 143,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-09T04:14:03.0213095Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-09T04:14:06.1680447Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 144,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-09T04:14:15.9713491Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-09T04:14:19.1045132Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 145,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-09T04:14:28.838216Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-09T04:14:31.989114Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 146,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-09T04:14:41.748219Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": "Ordered by mistake",
+    "CancelledAt": "2026-12-09T04:14:44.8685424Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 147,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-09T04:15:25.4146255Z",
+    "Status": "Cancelled",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 2,
+        "Total": 8,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 8,
+    "CancellationReason": "by mistake got order",
+    "CancelledAt": "2026-12-11T16:19:10.4287263Z",
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 148,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-09T04:15:48.2682942Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  },
+  {
+    "Id": 149,
+    "CustomerName": "omkar",
+    "PlacedAt": "2026-12-09T04:15:57.9549746Z",
+    "Status": "Placed",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ],
+    "Total": 4,
+    "CancellationReason": null,
+    "CancelledAt": null,
+    "PaymentMethod": "CashOnDelivery",
+    "RefundStatus": "NotApplicable",
+    "RefundAmount": 0
+  }
+]

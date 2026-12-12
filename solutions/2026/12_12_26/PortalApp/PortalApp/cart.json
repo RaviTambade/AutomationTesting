@@ -1,0 +1,39 @@
+[
+  {
+    "CustomerName": "Guest",
+    "Items": [
+      {
+        "ProductId": 13,
+        "Title": "Rose",
+        "UnitPrice": 5,
+        "Quantity": 1,
+        "Total": 5,
+        "IsCancelled": false,
+        "CancellationReason": null
+      },
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 2,
+        "Total": 8,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ]
+  },
+  {
+    "CustomerName": "omkar",
+    "Items": [
+      {
+        "ProductId": 12,
+        "Title": "Gerbera",
+        "UnitPrice": 4,
+        "Quantity": 1,
+        "Total": 4,
+        "IsCancelled": false,
+        "CancellationReason": null
+      }
+    ]
+  }
+]
