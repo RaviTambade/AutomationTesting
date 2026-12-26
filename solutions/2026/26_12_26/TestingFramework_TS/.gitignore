@@ -3,4 +3,7 @@ dist/
 test-results/
 playwright-report/
 .env
+e2etesting/.env
+e2etesting/test-results/
+e2etesting/playwright-report/
 *.log

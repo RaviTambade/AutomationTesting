@@ -1,0 +1,34 @@
+{
+  "products": {
+    "wirelessHeadphones": {
+      "id": "wireless-headphones",
+      "name": "Wireless Headphones",
+      "unitPrice": "₹2,499.00",
+      "quantity": 1
+    },
+    "bluetoothSpeaker": {
+      "id": "bluetooth-speaker",
+      "name": "Bluetooth Speaker",
+      "unitPrice": "₹1,799.00",
+      "quantity": 1
+    },
+    "smartWatch": {
+      "id": "smart-watch",
+      "name": "Smart Watch",
+      "unitPrice": "₹3,499.00",
+      "quantity": 1
+    }
+  },
+  "expected": {
+    "singleProductCount": "1",
+    "singleProductTotal": "₹2,499.00",
+    "afterRemovalCount": "1",
+    "afterRemovalTotal": "₹1,799.00",
+    "allProductsCount": "3",
+    "allProductsTotal": "₹7,797.00"
+  },
+  "paymentTokens": {
+    "success": "test-success",
+    "declined": "test-decline"
+  }
+}

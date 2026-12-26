@@ -1,7 +1,8 @@
 import type { Page } from "@playwright/test";
-import { BasePage } from "../../core/BasePage";
+import { BasePage } from "../BasePage";
 
 export class LoginPage extends BasePage {
+  
   static readonly email = "#email";
   static readonly password = "#password";
   static readonly loginButton = "#loginButton";

@@ -1,5 +1,5 @@
-import type { Page } from "@playwright/test";
-import { BasePage } from "../../core/BasePage";
+import type { Locator, Page } from "@playwright/test";
+import { BasePage } from "../BasePage";
 
 export class DashboardPage extends BasePage {
   static readonly dashboard = "#dashboard";
@@ -14,8 +14,16 @@ export class DashboardPage extends BasePage {
     await this.expectVisible(DashboardPage.dashboard);
   }
 
+  async open(baseUrl: string): Promise<void> {
+    await this.navigate(`${baseUrl}/dashboard`);
+  }
+
   async customerNameText(): Promise<string> {
     return this.page.locator(DashboardPage.customerName).innerText();
+  }
+
+  cartItemCount(): Locator {
+    return this.page.locator("#cartItemCount");
   }
 
   async logout(): Promise<void> {

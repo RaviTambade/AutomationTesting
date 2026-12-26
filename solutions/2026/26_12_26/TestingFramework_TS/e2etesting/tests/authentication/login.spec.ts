@@ -4,6 +4,7 @@ import { LoginPage } from "../../pages/authentication/LoginPage";
 import { DashboardPage } from "../../pages/account/DashboardPage";
 
 test.describe("authentication", () => {
+  
   async function openLogin(page: Page): Promise<LoginPage> {
     const loginPage = new LoginPage(page);
     await loginPage.open(settings.baseUrl);
@@ -11,7 +12,9 @@ test.describe("authentication", () => {
   }
 
   test("TC_LOGIN_001 valid login", async ({ page }) => {
+
     test.info().annotations.push({ type: "tag", description: "smoke" });
+
     const loginPage = await openLogin(page);
     await loginPage.login(settings.testEmail, settings.testPassword);
 

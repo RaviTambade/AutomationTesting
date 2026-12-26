@@ -3,11 +3,12 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "demo": "tsx demo_app/app.ts",
-    "test": "playwright test",
-    "test:headed": "playwright test --headed",
-    "test:smoke": "playwright test --grep \"valid login\"",
-    "test:report": "playwright test --reporter=html"
+    "demo": "tsx src/app.ts",
+    "test": "playwright test --config=e2etesting/playwright.config.ts",
+    "test:headed": "playwright test --config=e2etesting/playwright.config.ts --headed",
+    "test:smoke": "playwright test --config=e2etesting/playwright.config.ts --grep \"valid login\"",
+    "test:report": "playwright test --config=e2etesting/playwright.config.ts --reporter=html",
+    "typecheck": "tsc --noEmit --project e2etesting/tsconfig.json"
   },
   "dependencies": {
     "dotenv": "^17.2.3",
