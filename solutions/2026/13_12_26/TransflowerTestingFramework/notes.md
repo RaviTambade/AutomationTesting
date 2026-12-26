@@ -195,7 +195,40 @@ The test case calls `login()` instead of knowing how to locate and interact with
 
 A page can use reusable components such as Header, Navigation and ShoppingCart.
 
-\#chatgpt-mermaid-\_r_vr\_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(13, 13, 13);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-\_r_vr\_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_vr\_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_vr\_ .error-icon{fill:rgb(243, 243, 243);}#chatgpt-mermaid-\_r_vr\_ .error-text{fill:rgb(13, 13, 13);stroke:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_vr\_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-\_r_vr\_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-\_r_vr\_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-\_r_vr\_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-\_r_vr\_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-\_r_vr\_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-\_r_vr\_ .marker{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_vr\_ .marker.cross{stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_vr\_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-\_r_vr\_ p{margin:0;}#chatgpt-mermaid-\_r_vr\_ g.classGroup text{fill:rgb(83, 154, 248);stroke:none;font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:10px;}#chatgpt-mermaid-\_r_vr\_ g.classGroup text .title{font-weight:bolder;}#chatgpt-mermaid-\_r_vr\_ .cluster-label text{fill:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_vr\_ .cluster-label span{color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_vr\_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-\_r_vr\_ .cluster rect{fill:rgb(243, 243, 243);stroke:rgba(0, 0, 0, 0.1);stroke-width:1px;}#chatgpt-mermaid-\_r_vr\_ .cluster text{fill:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_vr\_ .cluster span{color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_vr\_ .nodeLabel,#chatgpt-mermaid-\_r_vr\_ .edgeLabel{color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_vr\_ .noteLabel .nodeLabel,#chatgpt-mermaid-\_r_vr\_ .noteLabel .edgeLabel{color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_vr\_ .edgeLabel .label rect{fill:rgb(222, 234, 251);}#chatgpt-mermaid-\_r_vr\_ .label text{fill:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_vr\_ .labelBkg{background:rgb(222, 234, 251);}#chatgpt-mermaid-\_r_vr\_ .edgeLabel .label span{background:rgb(222, 234, 251);}#chatgpt-mermaid-\_r_vr\_ .classTitle{font-weight:bolder;}#chatgpt-mermaid-\_r_vr\_ .node rect,#chatgpt-mermaid-\_r_vr\_ .node circle,#chatgpt-mermaid-\_r_vr\_ .node ellipse,#chatgpt-mermaid-\_r_vr\_ .node polygon,#chatgpt-mermaid-\_r_vr\_ .node path{fill:rgb(222, 234, 251);stroke:rgb(83, 154, 248);stroke-width:1;}#chatgpt-mermaid-\_r_vr\_ .divider{stroke:rgb(83, 154, 248);stroke-width:1;}#chatgpt-mermaid-\_r_vr\_ g.clickable{cursor:pointer;}#chatgpt-mermaid-\_r_vr\_ g.classGroup rect{fill:rgb(222, 234, 251);stroke:rgb(83, 154, 248);}#chatgpt-mermaid-\_r_vr\_ g.classGroup line{stroke:rgb(83, 154, 248);stroke-width:1;}#chatgpt-mermaid-\_r_vr\_ .classLabel .box{stroke:none;stroke-width:0;fill:rgb(222, 234, 251);opacity:0.5;}#chatgpt-mermaid-\_r_vr\_ .classLabel .label{fill:rgb(83, 154, 248);font-size:10px;}#chatgpt-mermaid-\_r_vr\_ .relation{stroke:rgb(143, 143, 143);stroke-width:1;fill:none;}#chatgpt-mermaid-\_r_vr\_ .dashed-line{stroke-dasharray:3;}#chatgpt-mermaid-\_r_vr\_ .dotted-line{stroke-dasharray:1 2;}#chatgpt-mermaid-\_r_vr\_ [id$="-compositionStart"],#chatgpt-mermaid-\_r_vr\_ .composition{fill:rgb(143, 143, 143)!important;stroke:rgb(143, 143, 143)!important;stroke-width:1;}#chatgpt-mermaid-\_r_vr\_ [id$="-compositionEnd"],#chatgpt-mermaid-\_r_vr\_ .composition{fill:rgb(143, 143, 143)!important;stroke:rgb(143, 143, 143)!important;stroke-width:1;}#chatgpt-mermaid-\_r_vr\_ [id$="-dependencyStart"],#chatgpt-mermaid-\_r_vr\_ .dependency{fill:rgb(143, 143, 143)!important;stroke:rgb(143, 143, 143)!important;stroke-width:1;}#chatgpt-mermaid-\_r_vr\_ [id$="-dependencyEnd"],#chatgpt-mermaid-\_r_vr\_ .dependency{fill:rgb(143, 143, 143)!important;stroke:rgb(143, 143, 143)!important;stroke-width:1;}#chatgpt-mermaid-\_r_vr\_ [id$="-extensionStart"],#chatgpt-mermaid-\_r_vr\_ .extension{fill:transparent!important;stroke:rgb(143, 143, 143)!important;stroke-width:1;}#chatgpt-mermaid-\_r_vr\_ [id$="-extensionEnd"],#chatgpt-mermaid-\_r_vr\_ .extension{fill:transparent!important;stroke:rgb(143, 143, 143)!important;stroke-width:1;}#chatgpt-mermaid-\_r_vr\_ [id$="-aggregationStart"],#chatgpt-mermaid-\_r_vr\_ .aggregation{fill:transparent!important;stroke:rgb(143, 143, 143)!important;stroke-width:1;}#chatgpt-mermaid-\_r_vr\_ [id$="-aggregationEnd"],#chatgpt-mermaid-\_r_vr\_ .aggregation{fill:transparent!important;stroke:rgb(143, 143, 143)!important;stroke-width:1;}#chatgpt-mermaid-\_r_vr\_ [id$="-lollipopStart"],#chatgpt-mermaid-\_r_vr\_ .lollipop{fill:rgb(222, 234, 251)!important;stroke:rgb(143, 143, 143)!important;stroke-width:1;}#chatgpt-mermaid-\_r_vr\_ [id$="-lollipopEnd"],#chatgpt-mermaid-\_r_vr\_ .lollipop{fill:rgb(222, 234, 251)!important;stroke:rgb(143, 143, 143)!important;stroke-width:1;}#chatgpt-mermaid-\_r_vr\_ .edgeTerminals{font-size:11px;line-height:initial;}#chatgpt-mermaid-\_r_vr\_ .classTitleText{text-anchor:middle;font-size:18px;fill:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_vr\_ .edgeLabel[data-look="neo"]{background-color:rgb(252, 252, 252);text-align:center;}#chatgpt-mermaid-\_r_vr\_ .edgeLabel[data-look="neo"] p{background-color:rgb(252, 252, 252);}#chatgpt-mermaid-\_r_vr\_ .edgeLabel[data-look="neo"] rect{opacity:0.5;background-color:rgb(252, 252, 252);fill:rgb(252, 252, 252);}#chatgpt-mermaid-\_r_vr\_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-\_r_vr\_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-\_r_vr\_ .node .neo-node{stroke:rgb(83, 154, 248);}#chatgpt-mermaid-\_r_vr\_ [data-look="neo"].node rect,#chatgpt-mermaid-\_r_vr\_ [data-look="neo"].cluster rect,#chatgpt-mermaid-\_r_vr\_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-\_r_vr\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_vr\_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-\_r_vr\_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-\_r_vr\_-gradient);stroke-width:1px;}#chatgpt-mermaid-\_r_vr\_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_vr\_ [data-look="neo"].node .neo-line path{stroke:rgb(83, 154, 248);filter:none;}#chatgpt-mermaid-\_r_vr\_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-\_r_vr\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_vr\_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-\_r_vr\_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-\_r_vr\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_vr\_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-\_r_vr\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_vr\_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}BasePage+page+navigate(url)+click(locator)+fill(locator, value)LoginPage+email+password+login_button+login(email, password)ProductPage+search_product(name)+select_product()CartPage+add_product()+remove_product()+get_total()Header+search()+open_cart()+logout()
+```
+                  +-----------------------------+
+                  |          BasePage           |
+                  +-----------------------------+
+                  | + page                      |
+                  +-----------------------------+
+                  | + navigate(url)             |
+                  | + click(locator)            |
+                  | + fill(locator, value)      |
+                  +-----------------------------+
+                              ^
+                              |
+              +---------------+----------------+
+              |               |                |
+              |               |                |
+     +----------------+ +----------------+ +----------------+
+     |   LoginPage    | |  ProductPage   | |    CartPage    |
+     +----------------+ +----------------+ +----------------+
+     | + email        | | + search       | | + add_product  |
+     | + password     | |   _product     | | + remove       |
+     | + login_button | | + select       | |   _product     |
+     +----------------+ |   _product     | | + get_total    |
+     | + login()      | +----------------+ +----------------+
+     +----------------+
+
+
+                  +-----------------------------+
+                  |           Header            |
+                  +-----------------------------+
+                  | + search()                  |
+                  | + open_cart()               |
+                  | + logout()                  |
+                  +-----------------------------+
+```
 
 ## **4. Implement the core framework**
 
@@ -418,10 +451,6 @@ One important architectural decision: use Pytest fixtures for test lifecycle man
 
 ## **9. Final engineering vision**
 
-[QA and Software Testing Services Experts | Ensure Flawless Software](https://images.openai.com/static-rsc-4/VLjNTGGDJEdl9E-qcldu149OeQs0dGlUq_44RkpA4pm0B48I9NfTvWSvDJT3lDQyCnyBMvxqbE99z4GWblzLM3JM1fvYdueXCyPlhR5LZo2P66mjmN7yf6B9SUOlKay5fXpkR7zoEH6_jWYj0uVkoIa6t-RyyTCAHX_Tbnd1y8g?purpose=inline)
-
-[appsierra.com](https://appsierra.com/blog/qa-and-software-testing-services-experts?utm_source=chatgpt.com)
-
 The objective is not to create 100 independent Python scripts.
 
 The objective is to build a reusable Testing Framework that can test different e-commerce applications by changing configuration, test data and page implementations.
@@ -452,6 +481,6 @@ Test Evidence + Reports
 
 **Transflower Mentor's message:**
 
-"Do not teach students to automate test cases. Teach them to engineer an automation framework."
+"Do not just learn to automate test cases. Learn to engineer an automation framework."
 
 That shift takes a student from being a script writer to becoming a Test Automation Engineer.

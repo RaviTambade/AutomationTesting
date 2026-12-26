@@ -1,95 +1,400 @@
-# Quality Assurance in AI (Artifitial Intelligence)
+# **Transflower Mentor Session**
+
+# **Quality Assurance in the Age of Artificial Intelligence**
+
+AI + Software Quality Engineering
+
+TAP Learning Session
 
 
-Today many students think that **only developers are important** in software companies.
-But the reality of modern software engineering is changing very fast.
 
-Let me explain something important.
+**Session Theme:** Developers create software. QA engineers establish confidence that the software is ready for the real world.
 
-**QA teams are not going anywhere.**
-In fact, they are about to become **the most important people in the room.**
+## **1. Opening the classroom – A question for students**
 
-Why? 🤔
+**Ravi Sir:**
 
-Today **AI tools** like coding assistants help developers generate code **faster than ever before**.
-Features that earlier took **weeks** can now be created in **hours**.
+"Good morning, everyone!
 
-One developer using AI can produce the amount of code that earlier required a **small team**.
+Let me ask you a simple question.
 
-But there is a serious problem.
+Suppose tomorrow, an AI coding assistant helps you develop an entire e-commerce application in just two hours.
 
-⚠️ **AI can generate code… but it cannot guarantee correctness.**
+It generates:
 
-AI does not truly *understand the business logic*.
-AI does not fully understand *real-world user behavior*.
-AI does not ensure that *every scenario is safe in production*.
+- Customer registration.
+- Login and authentication.
+- Product catalogue.
+- Shopping cart.
+- Order processing.
+- Payment integration.
+- Database operations.
 
-So what happens?
+Now tell me something.
 
-Every day **more and more unverified code** is going into production systems.
+**Can we directly deploy this application into production?**
 
-This creates a dangerous gap:
+: Sir, if AI has generated the code correctly, why not?
 
-📈 **Code is being written faster than it is being understood.**
+**Ravi Sir:** Interesting! But who verified whether the generated code actually works?
 
-And that gap creates **risk**.
+: We can execute the application and check it.
 
-That is where **QA engineers become critical.**
+**Ravi Sir:** Good! But what if a customer makes two simultaneous payments? What if the inventory becomes negative? What if an unauthorized customer accesses another customer's order?
 
-This is not just a developer problem.
-This is fundamentally a **QA problem**.
+Can AI guarantee that these scenarios are handled correctly?
 
-Great organizations are already realizing this.
+: No, sir. We need testing.
 
-They are no longer asking:
+**Ravi Sir:**
 
-❌ *How can we automate more tests?*
+Exactly!
 
-Instead they are asking a much deeper question:
+Welcome to the new world of Quality Assurance.
 
-✅ *How can we be confident that what we are shipping is actually correct?*
+Remember:
 
-This requires much more than writing test scripts.
+**Generating software is becoming easier. Establishing confidence in software is becoming harder.**
 
-It requires:
+## **2. Understanding the changing software engineering landscape**
 
-- 🔹 Deep understanding of the **system architecture**
-- 🔹 Knowledge of **business rules**
-- 🔹 Understanding of **edge cases and failure scenarios**
-- 🔹 Ability to **think like real users**
-- 🔹 Experience with **production systems**
+Traditionally, software development followed this journey:
 
-In other words, it requires **judgment and engineering thinking**.
+### **Traditional software development**
 
-The QA engineers I respect the most are not worried about AI replacing them.
+**Business Requirements**
 
-Instead they are observing something interesting.
+**Developer writes code**
 
-Developers are celebrating **AI-generated code**.
+**QA writes test cases**
 
-But someone still needs to ask:
+**Testing and Bug Fixing**
 
-- ❓ *Is this code correct?*
-- ❓ *Is it safe?*
-- ❓ *Will it fail in production?*
-- ❓ *What happens in edge cases?*
+**Production Deployment**
 
-And that **someone is QA**.
+Today, AI changes the development process.
 
-QA engineers know **how to verify systems**.
+### **AI-assisted software engineering**
 
-That is not a shrinking role.
+**Business Requirements**
 
-That is **leverage**. 🚀
+**Developer + AI Coding Assistant**
 
-In the AI era:
+**Rapid Code Generation**
 
-Developers may generate code faster.
-But **QA will decide whether that code deserves to go into production.**
+**Quality Engineering and Verification**
 
-And that makes QA not just testers…
+Functional + Security + Performance + Reliability
 
-But **guardians of software quality.** 🛡️
+**Production Confidence**
 
+The important change is that quality cannot be postponed until development is finished.
 
-### Tap your potential.
+QA must participate throughout the software engineering lifecycle.
+
+## **3. What exactly is Quality Assurance?**
+
+Let's understand three important terms.
+
+| Concept                | Meaning                                                        |
+| ---------------------- | -------------------------------------------------------------- |
+| Quality Assurance (QA) | Preventing defects through processes and engineering practices |
+| Quality Control (QC)   | Identifying defects in the developed product                   |
+| Software Testing       | Executing software to evaluate its behaviour                   |
+
+Consider a simple example.
+
+You are developing an insurance application.
+
+A customer purchases a life insurance policy.
+
+The business rule says:
+
+- Customer must be registered.
+- Customer must satisfy eligibility conditions.
+- Policy premium must be calculated correctly.
+- Policy must be issued only after successful payment.
+- Claims must be processed according to policy conditions.
+
+A QA engineer must understand these business rules before writing test scripts.
+
+**Testing is not simply clicking buttons. Testing is verifying business expectations.**
+
+## **4. The new responsibilities of AI-era QA engineers**
+
+A modern QA engineer needs multiple engineering capabilities.
+
+**1. System Architecture Understanding**
+
+Understand how frontend, backend, APIs, databases and services communicate.
+
+**2. Business Domain Knowledge**
+
+Understand customer journeys, business rules, workflows and transactions.
+
+**3. Security and Reliability**
+
+Identify authorization failures, data leaks, invalid transactions and unexpected system behaviour.
+
+**4. Critical Thinking**
+
+Ask what can go wrong, what has not been considered and what happens under unusual conditions.
+
+**5. AI and Automation Fluency**
+
+Use AI to generate test scenarios, automation scripts, test data and defect analysis, then independently validate the results.
+
+## **5. Practical classroom example – Transflower Retail Store**
+
+Let's take a real-world business scenario.
+
+**Business Requirement:**
+
+A registered customer should be able to purchase a product from the Transflower Retail Store.
+
+Normal user journey:
+
+```
+Customer
+   |
+   v
+Login
+   |
+   v
+Browse Products
+   |
+   v
+Add Product to Cart
+   |
+   v
+Checkout
+   |
+   v
+Payment
+   |
+   v
+Order Confirmation
+```
+
+Now, imagine AI has generated all the code.
+
+As QA engineers, we should investigate different scenarios.
+
+### **Think beyond the happy path**
+
+| Test scenario                   | Expected behaviour                    |
+| ------------------------------- | ------------------------------------- |
+| Valid login                     | Customer accesses dashboard           |
+| Invalid password                | Login rejected                        |
+| Add available product           | Product added to cart                 |
+| Add unavailable product         | Appropriate message displayed         |
+| Quantity exceeds stock          | Order rejected or quantity restricted |
+| Payment fails                   | Order not confirmed                   |
+| Duplicate payment request       | No duplicate charge                   |
+| Unauthorized order access       | Access denied                         |
+| Two customers buy the last item | Inventory remains consistent          |
+
+**Ravi Sir's question:**
+
+"Students, which of these scenarios would AI automatically understand without being given the business requirements?"
+
+The answer: We cannot assume that it will.
+
+AI can help discover and generate tests, but QA engineers must establish expected behaviour and verify the evidence.
+
+## **6. How AI can help QA engineers**
+
+AI is not the enemy of QA. It can become a powerful engineering assistant.
+
+| QA activity          | How AI can assist                           |
+| -------------------- | ------------------------------------------- |
+| Requirement analysis | Identify missing requirements               |
+| Test case design     | Generate positive and negative scenarios    |
+| Test data generation | Create valid and invalid datasets           |
+| Automation           | Generate Playwright scripts                 |
+| API testing          | Suggest API validation scenarios            |
+| Defect analysis      | Summarize logs and identify possible causes |
+| Regression testing   | Suggest impacted test cases                 |
+| Documentation        | Generate test reports                       |
+
+But remember:
+
+**AI-generated test cases also require validation.**
+
+An incorrect test script can produce a false sense of confidence.
+
+## **7. Hands-on TAP laboratory**
+
+Practical Assignment
+
+**Assignment: Test an AI-generated Insurance Application**
+
+Business scenario:
+
+A customer purchases an insurance policy and subsequently submits a claim.
+
+Students must verify the following workflow:
+
+```
+Customer Registration
+        |
+        v
+Purchase Insurance Policy
+        |
+        v
+Pay Premium
+        |
+        v
+Policy Activation
+        |
+        v
+Submit Insurance Claim
+        |
+        v
+Claim Verification
+        |
+        v
+Approve / Reject Claim
+```
+
+**Student activities:**
+
+1. Ask an AI assistant to generate test scenarios.
+2. Identify missing business scenarios.
+3. Prepare positive and negative test cases.
+4. Write API test cases.
+5. Automate selected scenarios using Python + Pytest + Playwright.
+6. Execute tests and capture evidence.
+7. Report defects with steps to reproduce.
+8. Analyse whether the application is ready for deployment.
+
+### **Sample test case**
+
+| Field        | Description                       |
+| ------------ | --------------------------------- |
+| Test ID      | CLAIM_001                         |
+| Scenario     | Submit claim for an active policy |
+| Precondition | Customer has an active policy     |
+| Action       | Submit a valid insurance claim    |
+| Expected     | Claim is registered successfully  |
+| Actual       | To be verified                    |
+| Status       | Pending execution                 |
+
+## **8. Career direction – From Tester to Quality Engineer**
+
+Students, understand the difference.
+
+| Traditional tester mindset | Modern quality engineer mindset     |
+| -------------------------- | ----------------------------------- |
+| Executes test cases        | Understands business requirements   |
+| Finds bugs                 | Prevents quality risks              |
+| Tests UI screens           | Tests complete systems              |
+| Automates scripts          | Designs automation frameworks       |
+| Reports failures           | Investigates root causes            |
+| Tests after development    | Collaborates throughout development |
+| Focuses on test coverage   | Focuses on risk and confidence      |
+
+### **Skills roadmap for TAP QA students**
+
+1. **Foundation**
+
+   Python, OOP, SQL, HTML, CSS, JavaScript and HTTP.
+2. **Testing Fundamentals**
+
+   SDLC, STLC, test scenarios, test cases, defect lifecycle and exploratory testing.
+3. **Automation Engineering**
+
+   Python, Pytest, Playwright, API automation and test framework architecture.
+4. **Quality Engineering**
+
+   Integration testing, database testing, security testing, performance and CI/CD.
+5. **AI-enabled QA**
+
+   AI-assisted test generation, intelligent test analysis, LLM evaluation and automation.
+6. **Product Engineering**
+
+   Test a complete business application, analyse production risks and demonstrate quality ownership.
+
+## **9. Final classroom discussion**
+
+**Ravi Sir:**
+
+"Students, I want you to remember one thing.
+
+In the past, companies needed people who could write code.
+
+Today, companies need people who can build software quickly.
+
+Tomorrow, companies will need engineers who can establish whether software is trustworthy.
+
+AI can write a thousand lines of code.
+
+But who will verify whether those thousand lines correctly implement the business requirement?
+
+Who will investigate the failure?
+
+Who will challenge the assumptions?
+
+Who will protect customer data?
+
+Who will establish confidence before deployment?
+
+That is where Quality Engineering becomes important."
+
+## **10. Mentor's closing message**
+
+# **AI can generate code. Engineering judgment establishes quality.**
+
+Software development is not just about building features. It is about building systems that people can trust.
+
+Don't limit yourself to becoming someone who executes test scripts.
+
+Become someone who understands business, architecture, technology, risks and users.
+
+**Don't just learn automation. Learn how to engineer quality.**
+
+## **Tap your potential.**
+
+**Transflower Learning – Learn. Apply. Build. Verify. Grow.**
+
+## **11. Check your understanding**
+
+**Knowledge check**
+
+0/4 answered
+
+**1. Can AI-generated code be assumed to be production-ready?**
+
+Yes, always
+
+No, it needs verification
+
+Only if it compiles
+
+**2. What is the primary purpose of Quality Assurance?**
+
+Only finding bugs
+
+Preventing quality problems through engineering practices
+
+Only writing automation scripts
+
+**3. What should a QA engineer understand before testing an insurance claim?**
+
+Only the UI design
+
+Only the programming language
+
+Business rules and claim-processing workflow
+
+**4. What is the best role for AI in test automation?**
+
+Replace all QA decisions
+
+Assist test design and automation, with human validation
+
+Approve every release automatically
+
+Submit answers
+
+**Next practical session:** Building an AI-assisted QA Automation Framework using Python, Pytest and Playwright for the Transflower Retail Store.
